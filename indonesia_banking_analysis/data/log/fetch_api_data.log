@@ -3950,3 +3950,9 @@
 2026-11-24 07:34:41,776 - INFO - Fetched 21 records for NPL
 2026-11-24 07:35:25,476 - INFO - Fetched 21 records for CAR
 2026-11-24 07:35:25,478 - INFO - Data saved to indonesia_banking_analysis/data/raw/raw_banking_metrics_2026-11-24.csv
+2026-11-25 06:00:52,439 - INFO - Starting API fetch process...
+2026-11-25 06:00:52,793 - INFO - Fetched 40 records for NIM
+2026-11-25 06:00:52,891 - INFO - Fetched 0 records for LDR
+2026-11-25 06:00:53,078 - INFO - Fetched 21 records for NPL
+2026-11-25 06:00:53,261 - INFO - Fetched 21 records for CAR
+2026-11-25 06:00:53,263 - INFO - Data saved to indonesia_banking_analysis/data/raw/raw_banking_metrics_2026-11-25.csv
