@@ -2035,3 +2035,6 @@
 2026-12-23 03:58:52,107 - INFO - Starting data cleaning process...
 2026-12-23 03:58:52,107 - INFO - Loading raw data from indonesia_banking_analysis/data/raw/raw_banking_metrics_2026-12-23.csv
 2026-12-23 03:58:52,111 - INFO - Cleaned data saved to indonesia_banking_analysis/data/std/std_banking_metrics_2026-12-23.csv
+2026-12-24 04:04:13,163 - INFO - Starting data cleaning process...
+2026-12-24 04:04:13,163 - INFO - Loading raw data from indonesia_banking_analysis/data/raw/raw_banking_metrics_2026-12-24.csv
+2026-12-24 04:04:13,167 - INFO - Cleaned data saved to indonesia_banking_analysis/data/std/std_banking_metrics_2026-12-24.csv
